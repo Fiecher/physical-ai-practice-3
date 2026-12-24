@@ -1,0 +1,13 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.1.1, pluggy-1.7.0 -- /usr/bin/python3
+cachedir: .pytest_cache
+rootdir: /content/p3
+configfile: pytest.ini
+plugins: langsmith-0.17.0, anyio-4.16.0, platformdirs-4.15.1, typeguard-4.7.0
+collecting ... collected 3 items
+
+tests/test_inference_loop.py::test_returns_success_and_steps PASSED      [ 33%]
+tests/test_inference_loop.py::test_timeout_returns_false PASSED          [ 66%]
+tests/test_inference_loop.py::test_uses_no_grad PASSED                   [100%]
+
+============================== 3 passed in 3.82s ===============================

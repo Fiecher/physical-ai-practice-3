@@ -1,0 +1,12 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.1.1, pluggy-1.7.0 -- /usr/bin/python3
+cachedir: .pytest_cache
+rootdir: /content/p3
+configfile: pytest.ini
+plugins: langsmith-0.17.0, anyio-4.16.0, platformdirs-4.15.1, typeguard-4.7.0
+collecting ... collected 2 items
+
+tests/test_lerobot_writer.py::test_writer_produces_loadable_dataset PASSED [ 50%]
+tests/test_lerobot_writer.py::test_training_dataset_reads_lerobot PASSED [100%]
+
+============================== 2 passed in 20.59s ==============================

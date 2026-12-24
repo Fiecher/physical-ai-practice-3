@@ -1,0 +1,8 @@
+датасет:           dataset/test_5
+версия формата:    v3.0
+эпизодов:          5
+кадров:            257
+fps:               20
+изображение:       (3, 84, 84) torch.float32 [0.00, 1.00]
+observation.state: (8,) torch.float32
+action:            (8,) torch.float32
